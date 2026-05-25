@@ -1,34 +1,49 @@
 # Christopher David Wheeler, Ph.D.
 
-Independent software developer based in Mexico. Available for
-remote work, US Eastern through Pacific time zones.
+American independent builder based in Mexico, working remotely across US
+Eastern through Pacific time zones. Two co-equal professional
+lanes.
 
-Former Headmaster of a 700-student independent school
-(Tower Hill School, Wilmington DE — $28M budget, 205 employees).
-Ph.D. in Music Composition, SUNY Stony Brook, 1996.
-Author of seven non-fiction books under the pen name Cristo López.
+## (1) AI-native software development
 
-## What I do
+Three years deep on AI-assisted development, building and shipping
+production software end-to-end with Claude Code and Cursor as
+primary collaborators. Twelve years as an independent full-stack
+developer before that. Comfortable across JavaScript / TypeScript,
+React, Node.js, Python, and the Claude and OpenAI APIs.
 
-I design, build, and ship production software solo, with heavy use
-of AI-assisted development (Claude Code, Cursor). Twelve years of
-full-stack work — mobile apps, Chrome extensions, automated trading
-systems, and web applications. Comfortable across JavaScript /
-TypeScript, React, Node.js, and Python.
+## (2) Active retail investing and trading
+
+30 years of active personal trading across US equities, options,
+and cryptocurrency. Experience across timeframes from long-term
+position to intraday. Personal portfolio actively traded in the
+$100K–$1M range. Methods include technical analysis, financial-
+statement analysis, and using AI tooling to find alpha and
+identify expected-value opportunities.
+
+The two lanes converge in current work — see
+`polymarket-weather-trader` below.
 
 ## Selected work
 
 📈 **[polymarket-weather-trader](https://github.com/cw1960/polymarket-weather-trader)**
-Research and trading system for Polymarket high-temperature
-resolution markets. Multi-source weather data pipeline,
-probabilistic modeling of bracket outcomes, automated signal
-generation with hard pause-flag safety, VPS deployment. Built solo
-with AI-assisted development.
+Research and signal-generation system for Polymarket's high-
+temperature resolution markets. Multi-source weather data pipeline,
+probabilistic modeling of bracket outcomes, deployed to a Linux
+VPS. Built solo around explicit AI-collaboration discipline (see
+the repo's CLAUDE.md). The intersection of my two lanes.
 
-🪦 **LifeLegacy** — End-of-life planning web application.
-Designed, built, and shipped solo (React, Node.js). Acquired by a
-third-party developer and now operating commercially as
-[eternalvault.app](https://eternalvault.app).
+⚡ **[LBFV3-June3.1.1](https://github.com/cw1960/LBFV3-June3.1.1)** — Lightning Bolt Fix V3
+Chrome extension sidepanel that bypassed Bolt.new's native error-
+correction workflow by routing errors to an external LLM. Shipped
+commercially with approximately 100 paying monthly subscribers
+until Bolt.new changed their platform logic.
+
+🪦 **[LifeLegacyMe-2025](https://github.com/cw1960/LifeLegacyMe-2025)** — LifeLegacy.me
+End-of-life planning web application with client-side AES-256
+encryption and a three-key Shamir-style trust system. Acquired in
+2025 by a third-party independent developer and now operating
+commercially as [eternalvault.app](https://eternalvault.app).
 
 📚 **Books** (as Cristo López) — Seven non-fiction works on
 philosophy, spirituality, and reflective practice. See the
@@ -36,22 +51,12 @@ philosophy, spirituality, and reflective practice. See the
 
 ## Background
 
-30 years in independent-school education, finishing as Headmaster
-of Tower Hill School (9 years). Previously Assistant Head of
-School, Director of Admission, and Dean of Students at Lake Forest
-Academy (14 years), and Music & English teacher at St. Paul's
-School in Garden City, NY (9 years).
-
-As Headmaster I led $11M in successful capital campaigns, oversaw
-construction of a new Science and Mathematics building and new
-athletic facilities, directed a campus-wide curriculum overhaul,
-and led the integration of campus-wide wireless networking and
-instructional technology.
-
-Retired from academia in 2012 to pursue software development
-full-time as an independent practitioner.
+Before software and markets, 29 years in independent-school
+education — beginning as a music and English teacher, progressing
+through senior administrative roles. Retired from
+academia in 2012 to pursue independent software development
+full-time. Ph.D., Music Composition, SUNY Stony Brook (1996).
 
 ## Get in touch
 
-Open to remote contract and project work. Reach me through GitHub
-or via my Amazon author page.
+Open to remote contract and project work. Reach me through GitHub.
